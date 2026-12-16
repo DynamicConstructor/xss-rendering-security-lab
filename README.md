@@ -1,5 +1,17 @@
 # Cross-Site Scripting (XSS) — DOM Rendering Lab
 
+### Employer-review enhancement: defensive link handling
+
+`link_hardening.mjs` demonstrates literal-text rendering and explicit HTTPS destination validation. It complements the existing intentionally unsafe local XSS demonstrations; it is not a complete sanitizer.
+
+```bash
+node --test tests/test_link_hardening.mjs
+node --test tests/test_logic.mjs
+python -m unittest discover -s tests -v
+```
+
+**Walkthrough and evidence checklist:** [Employer demonstration](docs/EMPLOYER-DEMO.md). This is an educational demonstration, not a production deployment; manually reproduce the outcomes before claiming independent implementation.
+
 **Start here:** [Technical case study](docs/CASE-STUDY.md) · [Cloud verification](docs/VALIDATION.md) · [Browser demonstration instructions](docs/DEMO-EVIDENCE.md)
 
 **Type:** Local-only, deliberately vulnerable educational page. Never deploy this page publicly.
